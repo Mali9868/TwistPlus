@@ -1,0 +1,14 @@
+interface:
+  display_name: טוויסט פלוס
+  short_description: קריאייטיב, קופי בעברית, ביקורת אתרים ושיפור המרות
+  default_prompt: עבדי עם $twist-creative על השפה החזותית שלי, בדקי מה חסר והמליצי
+    על שיפור לפי הקהל והמטרה.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
