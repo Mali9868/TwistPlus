@@ -1,0 +1,14 @@
+name: Upload release asset
+on:
+  push:
+    branches: [claude/exciting-albattani-9gqlmy]
+permissions:
+  contents: write
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: gh release upload v1.0.0 twist-creative.zip --clobber --repo "${{ github.repository }}"
+        env:
+          GH_TOKEN: ${{ github.token }}
